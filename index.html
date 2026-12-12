@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TinySketch Studio — Kids Step-by-Step Drawing &amp; Coloring Books</title>
+<meta name="description" content="Printable how-to-draw books, cute animal coloring pages, and parent-approved art supplies by TinySketch Studio.">
+<style>
+  :root {
+    --bg: #FFFBF4;
+    --surface: #FFFFFF;
+    --tint: #FFF2DE;
+    --ink: #2B2A29;
+    --muted: #6A645E;
+    --accent: #E86A42;
+    --accent-dark: #CC5530;
+    --teal: #3B8C88;
+    --border: #EFE4D4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .wrap {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 34px 18px 48px 18px;
+  }
+  .header {
+    text-align: center;
+    margin-bottom: 24px;
+  }
+  .logo-badge {
+    width: 70px;
+    height: 70px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #E86A42 0%, #F4A261 100%);
+    color: #FFFFFF;
+    font-size: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 20px rgba(232, 106, 66, 0.25);
+  }
+  h1 {
+    font-size: 27px;
+    font-weight: 800;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.3px;
+  }
+  .tagline {
+    font-size: 14.5px;
+    color: var(--muted);
+    margin: 0 auto;
+    max-width: 410px;
+  }
+
+  .hero-card {
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 12px 30px rgba(232, 106, 66, 0.08);
+  }
+  .pill-tag {
+    display: inline-block;
+    background: #FFE7DC;
+    color: var(--accent-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 5px 11px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+  .hero-title {
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    line-height: 1.25;
+  }
+  .hero-desc {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 14px 0;
+  }
+  .bullets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .chip {
+    background: var(--tint);
+    color: #7A4B1E;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+  .btn-primary {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: var(--accent);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15.5px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+  }
+  .btn-primary:hover {
+    background: var(--accent-dark);
+  }
+
+  .section-label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin: 24px 0 12px 4px;
+  }
+
+  .link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .link-card:hover {
+    transform: translateY(-1px);
+    border-color: var(--accent);
+  }
+  .link-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .icon-box {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--tint);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .link-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin: 0 0 2px 0;
+  }
+  .link-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 0;
+  }
+  .arrow {
+    color: var(--muted);
+    font-size: 18px;
+  }
+
+  .disclosure {
+    margin-top: 32px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div class="logo-badge">✏️</div>
+      <h1>TinySketch Studio</h1>
+      <p class="tagline">Fun step-by-step drawing books, cute coloring pages &amp; screen-free kids art printables.</p>
+    </header>
+
+    <section class="hero-card" style="border-color: var(--teal); margin-bottom: 18px;">
+      <div class="pill-tag" style="background: #E2F4F3; color: var(--teal);">🎁 Free Instant Sample • No Sign-Up</div>
+      <h2 class="hero-title">Free Sample: How to Draw a Cute Puppy (1-Page PDF)</h2>
+      <p class="hero-desc">Try our 4-step drawing guide &amp; practice sheet at home for free—print as many copies as you like!</p>
+      <a class="btn-primary" style="background: var(--teal);" href="./free-puppy-sample.pdf" target="_blank" rel="noopener">
+        Download Free Puppy Worksheet →
+      </a>
+    </section>
+
+    <section class="hero-card">
+      <div class="pill-tag">Full Printable PDF • Ages 4–10</div>
+      <h2 class="hero-title">How to Draw Cute Animals — Step-by-Step Drawing &amp; Coloring Book</h2>
+      <p class="hero-desc">Easy 4-step drawing guides + full coloring pages + blank practice frames for young artists. Print at home as many times as you like!</p>
+      <div class="bullets">
+        <span class="chip">✓ 6 Cute Animals</span>
+        <span class="chip">✓ 4-Step Visual Guides</span>
+        <span class="chip">✓ Full Coloring Pages</span>
+        <span class="chip">✓ US Letter PDF</span>
+      </div>
+      <!-- REPLACE href WITH YOUR PUBLISHED GUMROAD PRODUCT LINK -->
+      <a class="btn-primary" href="#YOUR-GUMROAD-KIDS-BOOK-LINK" target="_blank" rel="noopener">
+        Get the Full 15-Page Book — $4.99 →
+      </a>
+    </section>
+
+    <div class="section-label">Parent-Approved Kids Art Supplies</div>
+    <div class="link-list">
+      <!-- REPLACE EACH href WITH YOUR AMAZON AFFILIATE LINK -->
+      <a class="link-card" href="#YOUR-AMAZON-MARKERS-LINK" target="_blank" rel="noopener sponsored">
+        <div class="link-left">
+          <div class="icon-box">🖍️</div>
+          <div>
+            <div class="link-title">Washable Markers &amp; Twistable Crayons</div>
+            <div class="link-sub">Mess-free, vibrant colors for ages 4–10</div>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="#YOUR-AMAZON-SKETCHPAD-LINK" target="_blank" rel="noopener sponsored">
+        <div class="link-left">
+          <div class="icon-box">📒</div>
+          <div>
+            <div class="link-title">Thick Kids Drawing Pads &amp; Paper</div>
+            <div class="link-sub">Bleed-proof sketchbooks &amp; printer paper for coloring</div>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="#YOUR-AMAZON-COLOR-PENCILS-LINK" target="_blank" rel="noopener sponsored">
+        <div class="link-left">
+          <div class="icon-box">🎨</div>
+          <div>
+            <div class="link-title">Beginner Watercolor &amp; Colored Pencil Sets</div>
+            <div class="link-sub">Great for screen-free rainy-day afternoons</div>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+
+      <a class="link-card" href="#YOUR-AMAZON-ART-CADDY-LINK" target="_blank" rel="noopener sponsored">
+        <div class="link-left">
+          <div class="icon-box">🧰</div>
+          <div>
+            <div class="link-title">Kids Desk Art Organizers &amp; Caddies</div>
+            <div class="link-sub">Keep crayons, pencils &amp; scissors tidy</div>
+          </div>
+        </div>
+        <span class="arrow">↗</span>
+      </a>
+    </div>
+
+    <footer class="disclosure">
+      <strong>Disclosure:</strong> Some links on this page are affiliate links. As an Amazon Associate, TinySketch Studio may earn a small commission from qualifying purchases at no extra cost to you.<br><br>
+      © 2026 TinySketch Studio • For personal &amp; classroom use
+    </footer>
+  </div>
+</body>
+</html>

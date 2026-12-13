@@ -180,5 +180,222 @@
     "cta": "Shop Our Kids Art Picks →",
     "pin_title": "4 Essential Kids Art Supplies for Drawing & Coloring at Home",
     "pin_description": "Set up a mess-free, inspiring art corner for kids! See our favorite twistable crayons, washable markers, thick drawing pads, and printable animal drawing workbooks. #kidsartcorner #artsuppliesforkids #toddlerart #coloringtime #ad"
+  },
+  {
+    "day": 15,
+    "pin_num": 1,
+    "schedule_date": "12/24/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Cute Printable Coloring Pages for Kids",
+    "template": "bundle",
+    "art_files": [
+      "a.png",
+      "b.png",
+      "c.png",
+      "d.png",
+      "e.png",
+      "f.png",
+      "g.png",
+      "l.png",
+      "u.png"
+    ],
+    "accent": "#FF6B6B",
+    "bg_tint": "#FFF6EC",
+    "eyebrow": "AGES 3–7 • 28 PRINTABLE PAGES",
+    "headline": "A to Z Cute Animal Alphabet Coloring & Letter Tracing Book!",
+    "subtext": "26 bold kawaii animals + uppercase & lowercase letter tracing + bonus Master Certificate.",
+    "cta": "Grab the A–Z Printable PDF →",
+    "pin_title": "A to Z Cute Animal Alphabet Coloring & Tracing Book | 28 Printable Pages (Ages 3-7)",
+    "pin_description": "Make learning the ABCs fun and screen-free! This 28-page printable A to Z Cute Animal Coloring & Letter Tracing Book includes 26 adorable kawaii animals (Alligator to Zebra), bold hollow letters to color, guided tracing lines, and a printable Alphabet Master Certificate. Instant PDF download — print unlimited copies at home or for preschool & homeschool! #alphabetcoloringpages #printableforkids #preschoolactivities #abclearning #coloringbook"
+  },
+  {
+    "day": 16,
+    "pin_num": 2,
+    "schedule_date": "12/25/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Homeschool Art & Creative Ideas",
+    "template": "letter_hero",
+    "letter": "Aa",
+    "animal": "Alligator",
+    "art_files": [
+      "a.png"
+    ],
+    "accent": "#2EC4B6",
+    "bg_tint": "#EFFBF9",
+    "eyebrow": "LETTER A PRESCHOOL WORKSHEET",
+    "headline": "A is for Alligator — Bold Coloring + Letter Tracing!",
+    "subtext": "Part of our 28-page A to Z Animal Alphabet pack for little hands learning to write & color.",
+    "cta": "Get All 26 Letters A–Z →",
+    "pin_title": "Letter A is for Alligator Coloring & Tracing Page | A to Z Animal Alphabet Book",
+    "pin_description": "Teach Letter A with a smiling kawaii Alligator! Thick bold outlines make coloring easy for ages 3–7, plus big hollow A/a letters and dotted tracing practice. Get the complete 28-page A to Z Animal Alphabet Book instant PDF today! #lettera #alligatorcoloring #homeschoolpreschool #alphabettracing #kidsprintables"
+  },
+  {
+    "day": 17,
+    "pin_num": 3,
+    "schedule_date": "12/26/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Bold and Easy Coloring Pages",
+    "template": "letter_hero",
+    "letter": "Uu",
+    "animal": "Unicorn",
+    "art_files": [
+      "u.png"
+    ],
+    "accent": "#9B5DE5",
+    "bg_tint": "#F8F2FF",
+    "eyebrow": "BOLD & EASY KIDS COLORING",
+    "headline": "U is for Unicorn — Cute Kawaii ABC Coloring Page",
+    "subtext": "Thick clean outlines made for crayons & markers, paired with U u letter tracing practice.",
+    "cta": "Download the Full A–Z Book →",
+    "pin_title": "U is for Unicorn Coloring & ABC Tracing Page | Cute A-Z Animal Book for Kids",
+    "pin_description": "Kids adore this magical kawaii Unicorn! Included in the TinySketch Studio A to Z Cute Animal Alphabet Coloring & Tracing Book (28 printable US Letter pages). Great for quiet time, rainy days, and preschool alphabet practice. #unicorncoloringpage #boldandeasycoloring #kawaiicoloring #preschoolabc #printablesforkids"
+  },
+  {
+    "day": 18,
+    "pin_num": 4,
+    "schedule_date": "12/27/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Screen-Free Kids Activities & Printables",
+    "template": "letter_hero",
+    "letter": "Ll",
+    "animal": "Lion",
+    "art_files": [
+      "l.png"
+    ],
+    "accent": "#F77F00",
+    "bg_tint": "#FFF7EB",
+    "eyebrow": "SCREEN-FREE LEARNING FUN",
+    "headline": "L is for Lion — Preschool ABC Coloring & Tracing",
+    "subtext": "Build fine motor skills & alphabet confidence without screens — print at home in 1 minute!",
+    "cta": "Unlock All 26 Animal Pages →",
+    "pin_title": "L is for Lion Preschool Coloring & Tracing Worksheet | A-Z Animal Alphabet PDF",
+    "pin_description": "Screen-free fun for toddlers and preschoolers! Meet our cute L is for Lion page from the 28-page A to Z Animal Alphabet Coloring & Tracing Book. Includes large coloring art, hollow L l letters, and tracing lines. #screenfreekids #lioncoloring #preschoolworksheets #finemotorskills #printablecoloring"
+  },
+  {
+    "day": 19,
+    "pin_num": 5,
+    "schedule_date": "12/28/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Cute Printable Coloring Pages for Kids",
+    "template": "letter_hero",
+    "letter": "Nn",
+    "animal": "Narwhal",
+    "art_files": [
+      "n.png"
+    ],
+    "accent": "#00A8E8",
+    "bg_tint": "#EDF9FF",
+    "eyebrow": "KAWAII OCEAN ALPHABET",
+    "headline": "N is for Narwhal — Cute Ocean Animal ABC Page",
+    "subtext": "Kids love discovering N is for Narwhal! Simple shapes, thick lines & guided tracing.",
+    "cta": "Get the Complete A–Z PDF →",
+    "pin_title": "N is for Narwhal Alphabet Coloring Page | Cute Ocean Animal Tracing Book",
+    "pin_description": "A sweet kawaii Narwhal makes learning Letter N unforgettable! Get N is for Narwhal plus 25 more cute animals from A to Z, letter tracing rows, and a bonus completion certificate in one printable PDF. #narwhalcoloring #oceananimals #alphabetbook #kidsactivities #cuteprintables"
+  },
+  {
+    "day": 20,
+    "pin_num": 6,
+    "schedule_date": "12/29/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Easy Animal Drawing Tutorials",
+    "template": "letter_hero",
+    "letter": "Gg",
+    "animal": "Giraffe",
+    "art_files": [
+      "g.png"
+    ],
+    "accent": "#E76F51",
+    "bg_tint": "#FFF4EF",
+    "eyebrow": "AGES 3–7 • PRINT AT HOME",
+    "headline": "G is for Giraffe — Easy Kids Animal & Letter Practice",
+    "subtext": "Friendly oversized shapes help young kids color inside the lines and trace Gg neatly.",
+    "cta": "Get Book 2 (28 Pages) →",
+    "pin_title": "G is for Giraffe Coloring & Tracing Page | A to Z Cute Animal Alphabet Book",
+    "pin_description": "Cute smiling Giraffe ready for crayons! Part of the TinySketch Studio 28-page A to Z Animal Alphabet Coloring & Tracing Book for ages 3–7. Print as many copies as your little learner needs! #giraffecoloring #animalcoloringpages #kindergartenprep #alphabettracing #tinysketches"
+  },
+  {
+    "day": 21,
+    "pin_num": 7,
+    "schedule_date": "12/30/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Screen-Free Kids Activities & Printables",
+    "template": "letter_hero",
+    "letter": "Ss",
+    "animal": "Sloth",
+    "art_files": [
+      "s.png"
+    ],
+    "accent": "#52B788",
+    "bg_tint": "#F0FAF4",
+    "eyebrow": "QUIET TIME FAVORITE",
+    "headline": "S is for Sloth — Relaxing Coloring & ABC Tracing",
+    "subtext": "Perfect for afternoon quiet time, travel folders & homeschool morning baskets.",
+    "cta": "Download All 28 Pages →",
+    "pin_title": "S is for Sloth Quiet Time Coloring & Tracing | A-Z Kids Alphabet PDF",
+    "pin_description": "Slow down and color! S is for Sloth brings calm, joyful learning to quiet time or travel bags. Included in our 28-page A to Z Cute Animal Alphabet Coloring & Tracing Book instant digital download. #slothcoloring #quiettimeactivities #toddlercoloring #homeschoolmom #abclearning"
+  },
+  {
+    "day": 22,
+    "pin_num": 8,
+    "schedule_date": "12/31/2026",
+    "schedule_time": "12:00 PM",
+    "board": "Bold and Easy Coloring Pages",
+    "template": "letter_hero",
+    "letter": "Pp",
+    "animal": "Penguin",
+    "art_files": [
+      "p.png"
+    ],
+    "accent": "#3A86FF",
+    "bg_tint": "#EFF5FF",
+    "eyebrow": "THICK LINES • ZERO FRUSTRATION",
+    "headline": "P is for Penguin — Bold & Easy Animal Coloring",
+    "subtext": "Big open coloring areas + traceable P p letters designed for crayons & washable markers.",
+    "cta": "See the Full A–Z Book →",
+    "pin_title": "P is for Penguin Bold & Easy Coloring Page | Kids Alphabet & Tracing Pack",
+    "pin_description": "Super cute chubby Penguin for Letter P! Bold, clean black-and-white lines make coloring effortless for toddlers, preschoolers, and kindergarteners. Grab all 26 A–Z animals in one instant PDF! #penguincoloring #boldandeasy #preschoolcoloring #letterp #printablekids"
+  },
+  {
+    "day": 23,
+    "pin_num": 9,
+    "schedule_date": "01/01/2027",
+    "schedule_time": "12:00 PM",
+    "board": "Homeschool Art & Creative Ideas",
+    "template": "letter_hero",
+    "letter": "Zz",
+    "animal": "Zebra",
+    "art_files": [
+      "z.png"
+    ],
+    "accent": "#FF595E",
+    "bg_tint": "#FFF1F2",
+    "eyebrow": "FROM A TO Z + CERTIFICATE",
+    "headline": "Z is for Zebra — Finish the Alphabet & Earn a Certificate!",
+    "subtext": "Every book ends with a printable Alphabet Master Certificate to celebrate your child!",
+    "cta": "Get the Complete A–Z Pack →",
+    "pin_title": "Z is for Zebra + Printable Alphabet Certificate | 28-Page A-Z Animal Book",
+    "pin_description": "Celebrate finishing the ABCs with Z is for Zebra and a personalized Alphabet Master Certificate! 28 printable US Letter pages filled with cute animals, coloring fun, and letter tracing for ages 3–7. #zebracoloring #alphabetcertificate #homeschoolideas #preschoolgraduation #kidsprintables"
+  },
+  {
+    "day": 24,
+    "pin_num": 10,
+    "schedule_date": "01/02/2027",
+    "schedule_time": "12:00 PM",
+    "board": "How to Draw Step by Step for Kids",
+    "template": "quad_showcase",
+    "art_files": [
+      "c.png",
+      "k.png",
+      "o.png",
+      "t.png"
+    ],
+    "accent": "#FF8C42",
+    "bg_tint": "#FFF6EC",
+    "eyebrow": "26 CUTE ANIMALS • AGES 3–7",
+    "headline": "Learn ABCs the Fun Way — Color & Trace Every Animal A–Z!",
+    "subtext": "Includes Cat, Kangaroo, Owl, Turtle & 22 more cute friends + tracing rows + Certificate.",
+    "cta": "Get Instant PDF Download →",
+    "pin_title": "28-Page A to Z Cute Animal Coloring & Tracing Book | Preschool & Kindergarten PDF",
+    "pin_description": "Looking for a screen-free activity your kids will ask for again and again? Our A to Z Cute Animal Alphabet Book gives you 26 adorable animal coloring pages, big bubble letters, tracing practice, and a Master Certificate — instant download! #atozanimals #kidscoloringbook #lettertracing #preschoolprintable #tinysketchesstudio"
   }
 ]
